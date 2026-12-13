@@ -9,9 +9,8 @@
     
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Snowburst+One&size=20&pause=400&color=B3C3C6&center=true&vCenter=true&width=800&lines=I+often+dream+of+heaven+and+I+know+that+Tracy's+there;I+know+that+he+has+found+another+friend;Maybe+he's+found+the+answer+to+all+the+April+snow;Maybe+one+day+I'll+see+my+Tracy+again)](https://git.io/typing-svg)
 
-  <br />
-
-  <img align="right" width="350" src="https://github.com/user-attachments/assets/1a68bf37-74eb-4f3b-9b0a-a3decdba2642" style="margin-right: 15px;" />
+  <br><br>
+<img align="right" width="360" src="https://github.com/user-attachments/assets/1a68bf37-74eb-4f3b-9b0a-a3decdba2642" style="margin-right: 15px;" />
 
 </p>
 
@@ -26,13 +25,11 @@
 
   $\color{#66748e}{\textsf{rustcam iwvec or dni}}$
   
-  <br><br>
   [ata](https://orangedeltarune.atabook.org)  ⸝⸝ ⧽ ⸝⸝  [straw](https://0rangedeltarune.straw.page)  ⸝⸝ ⧽ ⸝⸝  [guns.lol](https://guns.lol/camrynrapidd)  ⸝⸝ ⧽ ⸝⸝  [color my tree !](https://colormytree.me/2026/01M8WMTMAVXGVBFEY032K6XTJJ)
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=8ba3b4&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&redirect=true)
 
 <br><br>
-<br>
 
 <img align="center" width="900" src="https://github.com/user-attachments/assets/3c53610f-280f-47b0-b4fe-3aa5b798a077" style="margin-right: 15px;" />
 
