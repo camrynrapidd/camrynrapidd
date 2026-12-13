@@ -52,7 +52,7 @@
   <br><br>
   $\color{#8495a9}{\textsf{10/04/25}}$
 <br><br>
-  $\color{#8495a9}{\textsf{art by [trav !](https://github.com/travissamuelrapid)}}$
+  $\color{#8495a9}{\textsf{art by}}$ [trav !](https://github.com/travissamuelrapid)
   
 <img align="center" width="340" src="https://github.com/user-attachments/assets/2cf32342-de4b-4142-9956-0859b492e3c9" style="margin-right: 15px;" />
 
