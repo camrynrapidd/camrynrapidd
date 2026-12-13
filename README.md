@@ -50,7 +50,7 @@
 
   $\color{#8495a9}{\textsf{me and the huzz}}$
   <br><br>
-  $\color{#8495a9}{\textsf{10/04/25}}$
+  $\color{#8495a9}{\textsf{< 10/04/25 3}}$
 <br><br>
   $\color{#8495a9}{\textsf{art by}}$ [trav !](https://github.com/travissamuelrapid)
   
