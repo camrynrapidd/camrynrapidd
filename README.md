@@ -29,8 +29,8 @@
   <br><br>
   [ata](https://orangedeltarune.atabook.org)  ⸝⸝ ⧽ ⸝⸝  [straw](https://0rangedeltarune.straw.page)  ⸝⸝ ⧽ ⸝⸝  [guns.lol](https://guns.lol/camrynrapidd)  ⸝⸝ ⧽ ⸝⸝  [color my tree !](https://colormytree.me/2026/01M8WMTMAVXGVBFEY032K6XTJJ)
   
-  <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&cover_image=true&theme=novatorem&show_offline=true&background_color=056ab1&interchange=false&profanity=false&hide_remaster=false&bar_color=c4dada&bar_color_cover=false" alt="spotify-github-profile" /></a>
-  
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=8ba3b4&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&redirect=true)
+
 <br><br>
 <br>
 
