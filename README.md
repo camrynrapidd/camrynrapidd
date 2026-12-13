@@ -3,7 +3,7 @@
 ![](https://komarev.com/ghpvc/?username=yellowdeltarune&color=7b94ac&style=for-the-badge&label=snowflakes)
 
   <br />
-  <img align="center" width="560" src="https://github.com/user-attachments/assets/6960f461-ac0d-421d-b812-943d21c04351" style="margin-right: 15px;" />
+  <img align="center" width="600" src="https://github.com/user-attachments/assets/6960f461-ac0d-421d-b812-943d21c04351" style="margin-right: 15px;" />
   <br />
 
     
@@ -11,7 +11,7 @@
 
   <br />
 
-  <img align="right" width="400" src="https://github.com/user-attachments/assets/1a68bf37-74eb-4f3b-9b0a-a3decdba2642" style="margin-right: 15px;" />
+  <img align="right" width="350" src="https://github.com/user-attachments/assets/1a68bf37-74eb-4f3b-9b0a-a3decdba2642" style="margin-right: 15px;" />
 
 </p>
 
