@@ -25,7 +25,7 @@
 
   $\color{#66748e}{\textsf{rustcam iwvec or dni}}$
   
-  [ata](https://orangedeltarune.atabook.org)  ⸝⸝ ⧽ ⸝⸝  [NEW straw](https://tearsbeforebedtlme.straw.page/home)  ⸝⸝ ⧽ ⸝⸝  [guns.lol](https://guns.lol/camrynrapidd)  ⸝⸝ ⧽ ⸝⸝  [color my tree !](https://colormytree.me/2026/01M8WMTMAVXGVBFEY032K6XTJJ)
+  [ata](https://orangedeltarune.atabook.org)  ⸝⸝ ⧽ ⸝⸝  [straw](https://tearsbeforebedtlme.straw.page/home)  ⸝⸝ ⧽ ⸝⸝  [guns.lol](https://guns.lol/camrynrapidd)  ⸝⸝ ⧽ ⸝⸝  [color my tree !](https://colormytree.me/2026/01M8WMTMAVXGVBFEY032K6XTJJ)
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=8ba3b4&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&redirect=true)
 
@@ -45,17 +45,8 @@
 
 <br><br>
 
-  $\color{#8495a9}{\textsf{me and the huzz}}$
+  $\color{#8495a9}{\textsf{me}}$
   <br><br>
-  $\color{#8495a9}{\textsf{< 10/04/25 3}}$
-<br><br>
-  $\color{#8495a9}{\textsf{art by}}$ [trav !](https://github.com/travissamuelrapid)
   
-<img align="center" width="340" src="https://github.com/user-attachments/assets/2cf32342-de4b-4142-9956-0859b492e3c9" style="margin-right: 15px;" />
-
-
-
-
-
-
+<img align="center" width="390" src="https://github.com/user-attachments/assets/4a2235da-b94d-44f8-8c83-8ec9c5e89111" style="margin-right: 15px;" />
 
