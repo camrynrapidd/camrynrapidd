@@ -25,7 +25,7 @@
 
   $\color{#66748e}{\textsf{rustcam iwvec or dni}}$
   
-  [ata](https://tearsbeforebedtlme.atabook.org)  ⸝⸝ ⧽ ⸝⸝  [straw](https://tearsbeforebedtlme.straw.page/home)  ⸝⸝ ⧽ ⸝⸝  [guns.lol](https://guns.lol/camrynrapidd)
+  [ata](https://tearsbeforebedtlme.atabook.org)  ⸝⸝ ⧽ ⸝⸝  [straw](https://tearsbeforebedtlme.straw.page/home)  ⸝⸝ ⧽ ⸝⸝  [prns.cc](https://pronouns.cc/@TEARSBEFOREBEDTlME)  ⸝⸝ ⧽ ⸝⸝  [guns.lol](https://guns.lol/camrynrapidd)
   
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=8ba3b4&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=uv946d21u20jnx52mzzjf7qlq&redirect=true)
 
